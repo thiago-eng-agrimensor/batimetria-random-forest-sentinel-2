@@ -1,4 +1,4 @@
-# Aplicação do Random Forest para estimativa de informações batimétricas em lagos por sensoriamento remoto
+# BATIMETRIA DERIVADA DE SATÉLITE UTILIZANDO O MÉTODO DE STUMPF E O ALGORITMO RANDOM FOREST: ESTUDO DE CASO NO LAGO DO IA DA UFRRJ 
 
 Repositório dos códigos em R utilizados no Trabalho de Conclusão de Curso de **Thiago Costa de Oliveira**, do curso de Engenharia de Agrimensura e Cartográfica da Universidade Federal Rural do Rio de Janeiro (UFRRJ), 2026.
 
